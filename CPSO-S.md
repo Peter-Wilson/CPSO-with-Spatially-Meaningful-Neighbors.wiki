@@ -7,3 +7,7 @@ The original version of CPSO is called CPSO-S. Developed by Van den bergh and En
 ![CPSO-S Pseudocode](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/blob/master/pictures/Pseudocode/CPSO_pseudocode.PNG)
 
 Since 1 dimensional problems are trivial to solve through Particle Swarm Optimization, separating the problem into 1-dimensional problems signiﬁcantly simpliﬁes the end goal. However, since each swarm operates almost in a vacuum, it has no idea of the values obtained by the other problems. This means if one value is dependent or aﬀected by another, there is no way of that being taken into account. This leads to the swarms getting stuck in a position that is locally optimal for each dimension but is not the global best solution to the problem.
+
+###Other Variants:
+- [CPSO-Sk](https://github.com/Peter-Wilson/CPSO/wiki/CPSO-Sk)
+- [CPSO-Rk](https://github.com/Peter-Wilson/CPSO/wiki/CPSO-Rk)
