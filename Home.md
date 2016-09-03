@@ -7,7 +7,7 @@ Click on the names of each variant to get more information on each.
 ###Topics Discussed:
 - [Project Intro](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/Introduction)
 - [PSO](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/PSO)
-- [CPSO and Variations](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/CPSO-S)
+- [CPSO and Variations](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/CPSO)
 - [Neighborhood Topologies](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/Neighborhood-Topologies)
 - [Delaunay Triangulation](https://github.com/Peter-Wilson/CPSO/wiki/Delaunay-Triangulation)
 - [Experiments](https://github.com/Peter-Wilson/CPSO/wiki/Experiments)
