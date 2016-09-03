@@ -42,23 +42,13 @@ solution or a bad solution, ultimately helping it converge on the best value. Th
 
 There are a number of diﬀerent parameters that can be altered to aﬀect the success of the algorithm. Increasing or decreasing these values can lead to diﬀerent results depending on the problem at hand. Experimentation is often required in order to get the best performance out of the algorithm.
 
-### Max Iterations
-This determines how many iterations the swarm will go through in to search for the optimal solution. Increasing this value can potentially lead to better results, providing it with more time to converge onto the optimal solution, though better algorithms should require less iterations to hit this target.
-
-### Swarm Size
-The size of the swarm determines the number of particles it employs to search for the optimal solution. Increasing this gives the swarm more information for each iteration and allows the swarm to have a higher likelyhood of ﬁnding the
-overall best solution
-
-### Inertial Weight (α)
-The Inertial weight determines how much of an inﬂuence the current velocity has on future velocities. A large Inertial weight will lead to the particle carrying on in it’s current direction allowing it to better search the search space
-(though potentially heading oﬀ towards worse values). A low Inertial weight will allow it to converge towards the best values more quickly but may have a hard time searching the rest of the potential values
-
-### Cognitive Weight (ω)
-The Cognitive weight notes the eﬀect the particles’ personal best solution has on its future velocity. Increasing this will keep the particle from venturing too far from this solution and only explore the neighboring space unless it leads to better results.
-
-### Social Weight (λ)
-This is called the social weight because it determines the effect other particles have on the current particle. This is the inﬂuence the global best (or the best solution currently found by the entire swarm/neighborhood) has on the
-future velocity of each particle. Diﬀerent neighborhood layouts/topologies can change the eﬀect of the social communication (See [Neighborhood Topologies](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/Neighborhood-Topologies)). A low value will have the particles mostly work on their own, whereas a large social weight will have all particles converge toward the best value.
+Parameter | Description
+----------|------------
+**Max Iterations**|This determines how many iterations the swarm will go through in to search for the optimal solution. Increasing this value can potentially lead to better results, providing it with more time to converge onto the optimal solution, though better algorithms should require less iterations to hit this target.
+**Swarm Size**|The size of the swarm determines the number of particles it employs to search for the optimal solution. Increasing this gives the swarm more information for each iteration and allows the swarm to have a higher likelyhood of ﬁnding the overall best solution
+**Inertial Weight (α)**|The Inertial weight determines how much of an inﬂuence the current velocity has on future velocities. A large Inertial weight will lead to the particle carrying on in it’s current direction allowing it to better search the search space (though potentially heading oﬀ towards worse values). A low Inertial weight will allow it to converge towards the best values more quickly but may have a hard time searching the rest of the potential values
+**Cognitive Weight (ω)**|The Cognitive weight notes the eﬀect the particles’ personal best solution has on its future velocity. Increasing this will keep the particle from venturing too far from this solution and only explore the neighboring space unless it leads to better results.
+**Social Weight (λ)**|This is called the social weight because it determines the effect other particles have on the current particle. This is the inﬂuence the global best (or the best solution currently found by the entire swarm/neighborhood) has on the future velocity of each particle. Diﬀerent neighborhood layouts/topologies can change the eﬀect of the social communication (See [Neighborhood Topologies](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/Neighborhood-Topologies)). A low value will have the particles mostly work on their own, whereas a large social weight will have all particles converge toward the best value.
 
 
 
