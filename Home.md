@@ -15,4 +15,4 @@ Click on the names of each variant to get more information on each.
 
 This project was developed with a test-first mentality and utilized the Continuous Integration tool (TravisCI) to ensure the code passed all those tests at all times.
 
-** See Thesis for Bibliography and References**
+****See Thesis for Bibliography and References****
