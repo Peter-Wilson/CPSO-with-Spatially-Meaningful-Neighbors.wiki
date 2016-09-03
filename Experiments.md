@@ -47,4 +47,4 @@ Name|function
 
 2 Experiments were conducted to prove the benefits that using a Spatially Meaningful Neighborhood Topology led to better results compared to their standard counterparts. These experiments are differentiated by the size of the problem. The first experiment tested problems of 6 dimensions and the second experiment tested larger problems of size 20. Find these experiments here:
 - [**Experiment 1: Low Dimensions**](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/Experiment-1:-low-dimensions)
--[**Experiment 2: High Dimensions**](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/Experiment-2:-high-dimensions)
+- [**Experiment 2: High Dimensions**](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/Experiment-2:-high-dimensions)
