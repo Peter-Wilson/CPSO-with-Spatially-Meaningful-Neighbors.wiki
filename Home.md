@@ -5,14 +5,14 @@ This is were I will discuss the details on what makes each variant different as 
 Click on the names of each variant to get more information on each.
 
 ###Topics Discussed:
+- [Project Intro](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/Introduction)
 - [PSO](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/PSO)
-- [CPSO](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/CPSO-S)
-- [Delaunay Triangulation](https://github.com/Peter-Wilson/CPSO/wiki/Delaunay-Triangulation)
+- [CPSO and Variations](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/CPSO-S)
 - [Neighborhood Topologies](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/Neighborhood-Topologies)
-
-###The variants implemented for this project are as follows:
-- [CPSO-S](https://github.com/Peter-Wilson/CPSO/wiki/CPSO-S)
-- [CPSO-Sk](https://github.com/Peter-Wilson/CPSO/wiki/CPSO-Sk)
-- [CPSO-Rk](https://github.com/Peter-Wilson/CPSO/wiki/CPSO-Rk)
+- [Delaunay Triangulation](https://github.com/Peter-Wilson/CPSO/wiki/Delaunay-Triangulation)
+- [Experiments](https://github.com/Peter-Wilson/CPSO/wiki/Experiments)
+- [Conclusion](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/Conclusion)
 
 This project was developed with a test-first mentality and utilized the Continuous Integration tool (TravisCI) to ensure the code passed all those tests at all times.
+
+** See Thesis for Bibliography and References**
