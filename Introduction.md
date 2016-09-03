@@ -6,5 +6,8 @@ One such communication method is to have particles communicate with each other i
 
 A way of solving this dimension problem would be to split the larger problem into a number of smaller problems. A variation on the standard PSO algorithm is called Co-operative PSO does exactly that. It breaks down high dimension problems into smaller problems that collaborate to solve the main problem. By using CPSO in conjunction with the ’Spatially Meaningful Neighbors’, this paper aims to bring that technique to higher dimension problems while still maintaining the subspace searching beneﬁts it oﬀers.
 
----- Thanks for reading!!!
 
+***
+
+Thanks for reading!!!
+--- Peter Wilson
