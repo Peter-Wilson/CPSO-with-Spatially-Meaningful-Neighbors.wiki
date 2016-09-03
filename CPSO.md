@@ -6,3 +6,8 @@ Much of the impetus of this problem spawns from having all the dimensions update
 optimal solution.
 
 **CPSO (or Cooperative Particle Swarm Optimization)** attempts to solve the ”curse of dimensionality” by instead dividing the  problem into multiple sub problems. This allows you to solve a subset of the dimensions separately by converting a single high dimension problem into a number of low dimension problems.With each iteration, the particles are then combined together to get a total ﬁtness value. It is important to not update all these particles before gathering the ﬁtness value as you will lead to similarly counter productive results. Diﬀerent variants of the algorithm introduce alternative ways of splitting the larger problem. An issue which arises from this separation is that it removes the dependencies of variables. For instance, if two dimensions are required to work together to improve the ﬁtness, they will be no longer able to do so directly if they are being updated with diﬀerent swarms.
+
+There are a number of variations the attempt to accomplish this goal in different ways. These variants are:
+- [CPSO-S](https://github.com/Peter-Wilson/CPSO/wiki/CPSO-S)
+- [CPSO-Sk](https://github.com/Peter-Wilson/CPSO/wiki/CPSO-Sk)
+- [CPSO-Rk](https://github.com/Peter-Wilson/CPSO/wiki/CPSO-Rk)
