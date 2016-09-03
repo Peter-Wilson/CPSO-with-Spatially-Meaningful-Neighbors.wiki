@@ -11,7 +11,7 @@ Click on the names of each variant to get more information on each.
 - [Neighborhood Topologies](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/Neighborhood-Topologies)
 - [Delaunay Triangulation](https://github.com/Peter-Wilson/CPSO/wiki/Delaunay-Triangulation)
 - [Experiments](https://github.com/Peter-Wilson/CPSO/wiki/Experiments)
-- [Conclusion](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/Conclusion)
+- [Conclusion](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/Conclusion-and-Future-Work)
 
 This project was developed with a test-first mentality and utilized the Continuous Integration tool (TravisCI) to ensure the code passed all those tests at all times.
 
