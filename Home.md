@@ -4,7 +4,7 @@ This is were I will discuss the details on what makes each variant different as 
 
 Click on the names of each variant to get more information on each.
 
-###Topics Discussed:
+### Topics Discussed:
 - [Project Intro](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/Introduction)
 - [PSO](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/PSO)
 - [CPSO and Variations](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/wiki/CPSO)
