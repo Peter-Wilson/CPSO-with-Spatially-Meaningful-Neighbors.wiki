@@ -1,7 +1,7 @@
 # Experiment Background
 The issue with the Delaunay Triangulation method for calculating Spatially Meaningful Neighbors, as originally pitched, was that the algorithm did not scale well to higher dimensions.[2] When the dimensions reached 4 or more, the process to calculate this Triangulation becomes signiﬁcantly more complex and time consuming. This excess calculation negates the beneﬁts that come from the new topology since it no longer becomes a viable option. By limiting the Delaunay Triangulation calculations to just 3-dimensions, the number of calculations required to create the triangulation drops to just O(n2), which is signiﬁcantly more manageable than the dimension dependant exponential problem it otherwise would be. In the following test, the Delaunay Triangulation method is used in conjunction with CPSO to attempt to still gain the beneﬁt of the topology while solving problems of dimension 20. The number of particles and swarms were uniformly increased with the dimension to ensure that all CPSO variants have enough particles to adequately search the search space. CPSO-S, for instance, would then need to be divided into 20 swarms so ensuring each swarm had at the very least, 2 particles was key. If the method can scale to larger dimensions, it may be a viable solution for a greater number of problem
 
-#Results
+# Results
 ## Rastrigin
 ![Table Rast](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/blob/master/pictures/Tables/Rastrigin-Large.PNG)
 
