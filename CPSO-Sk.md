@@ -3,7 +3,7 @@
 The ﬁrst variant proposed by Van den bergh and Engelbrecht is CPSO-Sk. Instead of dividing the problem dimensions into n 1-dimensional swarms, it now evenly divides the problem into k swarms (or as close to even as possible). The basis of this variant is to attempt to combine dimensions that are dependent on each other in hopes of overcoming local optima.
 The rest of the algorithm is identical to CPSO-S. It optimizes those multi-dimensional swarms separately and has them converge on a local optima, ultimately combining the individual solutions as it’s ﬁnal optimization value.
 
-###Pseudocode
+### Pseudocode
 ![CPSO-Sk](https://github.com/Peter-Wilson/CPSO-with-Spatially-Meaningful-Neighbors/blob/master/pictures/Pseudocode/CPSO_S_k_pseudocode.PNG)
 
 
@@ -11,6 +11,6 @@ However, though this leads to a better chance of matching dependent dimensions, 
 communication between swarms, it is impossible for the algorithm to break out of those local optima.
 
 
-###Other Variants:
+### Other Variants:
 - [CPSO-S](https://github.com/Peter-Wilson/CPSO/wiki/CPSO-S)
 - [CPSO-Rk](https://github.com/Peter-Wilson/CPSO/wiki/CPSO-Rk)
