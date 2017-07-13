@@ -1,4 +1,4 @@
-##Project Introduction
+## Project Introduction
 
 Particle Swarm Optimization is a population-based computational intelligence algorithm based on a concept similar to the ﬂocking pattern of birds. It uses the power of numbers to ﬁnd an optimal solution to a problem over the course of a number of generations. This is done by randomizing potential solutions (particles) and then continuously changing them based on information already determined by the other solutions. As such, it is important that there is a way for the particles to communicate information amongst themselves. The standard form of communication is a ’follow the leader’ formation where the best solution tells the rest of the particles to follow them. As the PSO algorithm matures, diﬀerent communication methods have been introduced.
 
